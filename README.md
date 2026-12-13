@@ -62,13 +62,16 @@
 
 ## 安装
 
-这个仓库只放源码，**不发布预编译 APK**。要跑就自己构建，见[从源码构建](#从源码构建)。
+**预编译包在 [Releases][releases] 页。** 要从源码自己构建见[从源码构建](#从源码构建)。
 
 | 项 | 要求 |
 | --- | --- |
 | 系统 | Android 7.0 及以上 |
 | 架构 | ARM64（`aarch64-linux-android`） |
 | 屏幕 | 有第二块显示屏才会启用双屏，检测不到就按单屏跑 |
+
+包体积 2.21 GiB，超过 GitHub 单文件 2 GiB 的上限，所以和上游一样按 2000 MiB 切成 `part1` / `part2` 两卷：
+两个都下下来放同一目录，解 `part1.rar` 即得 APK。校验用同页的 `SHA256SUMS.txt`。
 
 > **和你手上的上游官方包签名不同，覆盖安装会失败。** 从官方包换过来的话，先卸载旧版再装。
 > 卸载会清掉应用私有目录里的存档；原版资源不受影响（它在你自己选的目录里，重装后重选一次即可）。
@@ -142,6 +145,7 @@ python packaging/android/build.py --release-key --signing-config 你的配置.js
 并在需要时向相应权利人取得授权。
 
 [upstream]: https://github.com/MuRongxin/CLANNAD-remake
+[releases]: https://github.com/zjz1012/CLANNAD-remake/releases
 [branch]: https://github.com/zjz1012/CLANNAD-remake/tree/dualscreen-subscreen
 [pr]: https://github.com/MuRongxin/CLANNAD-remake/pull/14
 [winit-issue]: https://github.com/rust-windowing/winit/issues/4911
