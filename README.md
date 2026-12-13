@@ -7,6 +7,12 @@
 <p align="center"><strong>上屏看画面，下屏读对白。</strong><br>面向带上下两块屏的 Android 掌机维护的分支</p>
 
 <p align="center">
+  <img src="docs/preview/dualscreen.png" width="560" alt="上屏是场景画面，下屏是中文对白面板，同一句对白的同一时刻">
+</p>
+
+<p align="center"><sub>上屏 1920×1080，下屏 1280×960，同一句对白的同一时刻</sub></p>
+
+<p align="center">
   <a href="#这版做了什么">这版做了什么</a>　·　<a href="#支持的设备">支持的设备</a>　·　<a href="#安装">安装</a>　·　<a href="#首次启动">首次启动</a>　·　<a href="#从源码构建">从源码构建</a>　·　<a href="#和上游的关系">和上游的关系</a>
 </p>
 
