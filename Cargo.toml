@@ -47,6 +47,10 @@ sha2 = "0.10"
 [patch.crates-io]
 # Glyphon 0.12 shares an invariant vertex position with its GLES fragment inputs.
 glyphon = { path = "vendor/glyphon" }
+# Android 十字键走 AXIS_HAT_X/Y，不是 KEYCODE_DPAD_*。上游 winit 只把
+# MotionEvent 当触摸处理，十字键因此被吞掉。vendor 里补了这层翻译，
+# 详见 vendor/winit/src/platform_impl/android/mod.rs 的 HatState。
+winit = { path = "vendor/winit" }
 
 [target.'cfg(target_os = "linux")'.dependencies]
 x11rb = "0.13"
